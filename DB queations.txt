@@ -1,0 +1,45 @@
+1. install sql server and ssms
+2. how to conenct with windows authention 
+3. what is database
+4. type of database 
+https://www.bdrsuite.com/blog/system-databases-sql-server/
+5. inbuit vs user defined database 
+6. create(manual/GUI) /drop a adatabase 
+7. filegroup, files (datafile and logfile)
+8. create and drop filegroup /datafile 
+9. SA---in built login 
+10 model database and usage 
+11. sql server architectre 
+https://www.guru99.com/sql-server-architecture.html
+
+12. how to schedule a job 
+https://www.c-sharpcorner.com/article/job-scheduling-in-sql-server/
+1. install sql server and ssms
+2. how to conenct with windows authention 
+3. what is database
+4. type of database 
+https://www.bdrsuite.com/blog/system-databases-sql-server/
+5. inbuit vs user defined database 
+6. create(manual/GUI) /drop a adatabase 
+7. filegroup, files (datafile and logfile)
+8. create and drop filegroup /datafile 
+9. SA---in built login 
+10 model database and usage 
+11. sql server architectre 
+https://www.guru99.com/sql-server-architecture.html
+
+12. how to schedule a job 
+https://www.c-sharpcorner.com/article/job-scheduling-in-sql-server/
+
+Sumedha Saran
+3:26 PM
+use model 
+create table test(id int)
+insert into test values(111)
+refresh model database 
+see table section
+
+Sumedha Saran
+3:27 PM
+create database try1
+create database try1
